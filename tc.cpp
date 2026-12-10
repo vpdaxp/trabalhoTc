@@ -70,7 +70,8 @@ bool LerArgs(int argc, char* argv[],string& camArqv, bool& funcV, Prog& progm){
     if(camArqv.empty()){
         cerr << "Formato esperado" << argv[0] << "'-V'(opcional) arquivo.l [x1 x2 ...(cada xi sendo apenas o numero)]\n";
     }
-
+    progm.memoria["Y"] = 0;
+    return true;
 };
 
 int main(int argc, char* argv[]) {
